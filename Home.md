@@ -4,11 +4,11 @@ Leihs dient der Verwaltung von Geräte-Ausleihen. Der Katalog des Inventars steh
 
 Erläuterungen zu den vielfältigen Funktionen von Leihs finden Sie in den Kapiteln dieser Dokumentation:
 
-- [Suchen & Bestellen](/chapter1.md)
-- [Abholen & Zurückbringen](/ausgeben-and-zurucknehmen.md)
-- [Genehmigen & Herausgeben](/genehmigen-and-herausgeben.md)
-- [Inventarisieren & Verwalten](/inventarisieren.md)
-- [Admin](/test-1.md)
+- [Suchen & Bestellen](./Suchen%20und%20Bestellen)
+- [Abholen & Zurückbringen](./Abholen%20und%20Zurückbringen)
+- [Genehmigen & Herausgeben](./Genehmigen%20und%20Herausgeben)
+- [Inventarisieren & Verwalten](./Inventarisieren%20und%20Verwalten)
+- [Admin](./Admin)
 
 #### Wichtige Begriffe
 
